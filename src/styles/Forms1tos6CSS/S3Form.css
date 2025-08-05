@@ -1,0 +1,37 @@
+.form-section {
+  margin: 20px 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.form-section input,
+.form-section select {
+  display: block;
+  inline-size: 100%;
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-section button {
+  padding: 10px 20px;
+  background-color: #0066ff;
+  color: white;
+  border: none;
+  margin-block-start: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.form-actions-s1{
+  cursor: pointer;
+  display: block;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 1rem;
+}

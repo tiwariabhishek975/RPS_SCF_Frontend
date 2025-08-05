@@ -1,0 +1,201 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    inline-size: 500px; /* Reduced width for smaller size */
+    background: #fff;
+    padding: 20px 30px; /* Adjusted padding for smaller form */
+    border-radius: 15px; /* Added subtle border radius for style */
+    box-shadow: 10px 8px 15px rgba(11, 117, 108, 0.1); /* Light shadow for better visibility */
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-block-end: 20px; /* Reduced spacing for compact look */
+}
+.text-t1{
+
+    color: #0a781e;
+    font-size: 20px;
+    font-weight: 650;
+}
+.text {
+    color: #0a781e;
+    font-size: 30px; /* Reduced font size */
+    font-weight: 500;
+}
+
+
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Reduced spacing between inputs */
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    inline-size: 100%; /* Ensure inputs fit the container width */
+    block-size: 50px; /* Reduced height */
+    background: #eaeaea;
+    border-radius: 6px;
+}
+
+.input img {
+    margin: 0 15px;
+    inline-size: 20px; /* Reduced icon size */
+    block-size: 20px;
+}
+
+.input input {
+    inline-size: calc(100% - 40px); /* Adjusted for smaller icons */
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #797979;
+    font-size: 16px; /* Reduced font size */
+}
+
+
+.submit-container {
+    display: flex;
+    justify-content: space-around; /* Even spacing between buttons */
+    align-items: center; /* Center vertically */
+    gap: 20px; /* Balanced spacing between buttons */
+    margin-block-start: 40px;
+}
+
+/* General button styles */
+.submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    inline-size: 60px; /* Button width */
+    block-size: 20px; /* Button height */
+    font-size: 18px; /* Font size */
+    font-weight: 700; /* Bold text */
+    color: #fff; /* White text */
+    background-color: #59c267; /* Default purple background */
+    border-radius: 25px; /* Rounded corners */
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth hover effect */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  }
+
+
+
+
+
+/* Style for the "Update Captcha" button */
+.update-captcha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Space between icon and text */
+    inline-size: 60px; /* Adjusted width */
+    block-size: 20px; /* Button height */
+    color: #fff;
+    background: #59c267;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.1s ease;
+  }
+  
+  .update-captcha:hover {
+    background: #6c33cc;
+  }
+  
+  .update-captcha:active {
+    background: #3b0099;
+  }
+  
+  .update-icon {
+    font-size: 20px; /* Icon size */
+    color: #fff; /* Icon color */
+  }
+
+.gray {
+    background: #EAEAEA;
+    color: #676767;
+}
+
+.submit:hover {
+    background: #6c33cc; /* Slightly lighter purple for hover effect */
+    transform: scale(1.05); /* Subtle scaling on hover */
+}
+
+.submit:active {
+    background: #3b0099;
+    transform: scale(0.95); /* Slight button shrink on click */
+}
+
+/* CAPTCHA container */
+.captcha-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.captcha-display {
+    padding: 5px;
+    font-size: 14px; /* Reduced font size */
+    font-weight: bold;
+    background-color: #f3f3f3;
+    border: 2px solid #ddd; /* Slightly thinner border */
+    border-radius: 5px;
+}
+
+.captcha-error {
+    color: red;
+    font-size: 14px; /* Reduced font size */
+    margin-block-start: 5px;
+}
+
+
+
+.success-message {
+    color: green;
+    margin-block-start: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .error-message {
+    color: red;
+    margin-block-start: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .success-icon, .error-icon {
+    margin-inline-end: 5px;
+  }
+  
+
+  .register-container {
+  margin-block-start: 10px;
+  text-align: center;
+}
+
+.register {
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 15px;
+  background-color: #4c84af;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.register:hover {
+  background-color: #388e3c;
+}

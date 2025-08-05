@@ -1,0 +1,44 @@
+/* Common for both */
+.form-section {
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px #ccc;
+  max-inline-size: 600px;
+  margin: 0 auto;
+}
+input, select {
+  inline-size: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-block-start: 20px;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #135ba1;
+}
+img {
+  margin-block-start: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+.ack-text {
+  font-size: 16px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-inline-start: 5px solid #1976d2;
+  margin-block-end: 20px;
+}

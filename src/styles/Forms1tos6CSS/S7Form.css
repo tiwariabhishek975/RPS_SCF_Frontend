@@ -1,0 +1,30 @@
+.ack-text {
+  font-size: 1rem;
+  margin-block-end: 1rem;
+  color: #333;
+}
+
+.acknowledge-section {
+  margin-block-end: 10px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.checkbox-label {
+  font-size: 1rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.submit-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,58 @@
+.form-section {
+  max-inline-size: 600px;
+  margin: auto;
+  background-color: #f4f7fa;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.form-section h3 {
+  text-align: center;
+  margin-block-end: 20px;
+  color: #0a3d62;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: bold;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="file"],
+select {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="file"] {
+  padding: 5px;
+}
+
+.nav-button {
+  background-color: #0a3d62;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-block-start: 10px;
+}
+
+.nav-button:hover {
+  background-color: #064173;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+}

@@ -1,0 +1,16 @@
+.launch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  block-size: 100vh;
+  text-align: center;
+}
+button {
+  margin-block-start: 20px;
+  padding: 10px 30px;
+  background-color: #8570e4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
